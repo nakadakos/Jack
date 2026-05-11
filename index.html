@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nathan-Ave Pereira</title>
+  <meta name="description" content="A multi-disciplinary creator " />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ───────── NAV ───────── -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span>Nathan -</span>
+      <span class="nav-suit">♠</span>
+      <span>ve Pereira</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#work" class="nav-link">Work</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#achievements" class="nav-link">Achievements</a></li>
+      <li><a href="#reviews" class="nav-link">Reviews</a></li>
+      <li><a href="#contact" class="nav-link nav-cta">Let's Talk</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ───────── HERO ───────── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+
+        <h1 class="hero-title">
+          <span class="title-line">Creative.</span>
+          <span class="title-line gradient-text">Versatile.</span>
+          <span class="title-line">Relentless.</span>
+        </h1>
+        <p class="hero-desc">Code. Design. Music. Video. And everything in between.</p>
+        <div class="hero-pills">
+          <span class="pill">Developer</span>
+          <span class="pill">Designer</span>
+          <span class="pill">Musician</span>
+          <span class="pill">Editor</span>
+        </div>
+      </div>
+
+      <!-- HERO IMAGE -->
+      <div class="hero-image-wrapper">
+        <img src="Assets/nathaniel.png" alt="Nathaniel Pereira" class="hero-image" />
+        <div class="hero-image-glow"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────── WORK ───────── -->
+  <section class="section work-section" id="work">
+    <div class="section-header">
+      <p class="section-eyebrow">My Craft</p>
+      <h2 class="section-title">The <em>Hand</em> I Play</h2>
+      <p class="section-desc">A multi-disciplinary creator with range across every medium.</p>
+    </div>
+
+    <!-- Category Tabs -->
+    <div class="category-tabs" id="categoryTabs">
+      <button class="tab-btn active" data-cat="all" id="tab-all">All</button>
+      <button class="tab-btn" data-cat="code" id="tab-code">Code</button>
+      <button class="tab-btn" data-cat="design" id="tab-design">Design</button>
+      <button class="tab-btn" data-cat="music" id="tab-music">Music</button>
+      <button class="tab-btn" data-cat="video" id="tab-video">Video</button>
+      <button class="tab-btn" data-cat="other" id="tab-other">More</button>
+    </div>
+
+    <!-- Work Grid -->
+    <div class="work-grid" id="workGrid">
+
+      <!-- CODE PROJECTS -->
+      <article class="work-card" data-cat="code" id="project-festflow">
+        <div class="work-card-img code-bg">
+          <div class="project-visual code-visual">
+            <div class="code-lines">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="project-badge">React + Python</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag">Code</span>
+          <h3>FestFlow</h3>
+          <p>FestFlow is a web application that simplifies the process of managing and participating in sports
+            tournaments. It serves as a comprehensive platform for organizers to create and manage tournaments, and
+            for
+            participants to register and track their progress.</p>
+          <div class="work-tags">
+            <span>React</span><span>FastAPI</span><span>XGBoost</span><span>Python</span>
+          </div>
+          <a href="https://github.com/nakadakos" class="work-link">View Project →</a>
+        </div>
+      </article>
+
+      <article class="work-card" data-cat="code" id="project-IndoorNav">
+        <div class="work-card-img code-bg">
+          <div class="project-visual code-visual">
+            <div class="code-lines">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="project-badge">React + Java</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag">Code</span>
+          <h3>IndoorNav</h3>
+          <p>IndoorNav is a comprehensive indoor navigation solution designed to guide users through complex
+            environments such as shopping malls, airports, and university campuses. It leverages advanced
+            indoor positioning technologies, including Wi-Fi fingerprinting and Bluetooth Low Energy (BLE) beacons,
+            to provide accurate, real-time location tracking and routing. The platform features an intuitive
+            user interface that displays interactive floor plans, dynamic route suggestions, and points of interest.
+            Architected with a scalable microservices backend, IndoorNav supports multi-tenant deployments and
+            integrates seamlessly with existing infrastructure. Its intelligent routing engine optimizes paths
+            based on current location, user preferences, and environmental factors, ensuring efficient and
+            stress-free navigation in large indoor spaces.
+          </p>
+          <div class="work-tags">
+            <span>Java</span><span>React</span><span>Spring Boot</span><span>Node.js</span><span>PostgreSQL</span>
+          </div>
+          <a href="https://github.com/nakadakos" class="work-link">View Project →</a>
+        </div>
+      </article>
+
+      <article class="work-card" data-cat="code" id="project-jsmd">
+        <div class="work-card-img code-bg">
+          <div class="project-visual code-visual">
+            <div class="code-lines alt">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="project-badge">Python + Tkinter</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag">Code</span>
+          <h3>JSMD</h3>
+          <p>A desktop application for batch downloading and managing Minecraft Fabric mods with automated version
+            switching and backup management.</p>
+          <div class="work-tags">
+            <span>Python</span><span>Tkinter</span><span>API</span>
+          </div>
+          <a href="https://github.com/nakadakos/JSMD" class="work-link">View Project →</a>
+        </div>
+      </article>
+
+      <!-- DESIGN PROJECTS -->
+      <article class="work-card" data-cat="design" id="project-design1">
+        <div class="work-card-img design-bg">
+          <div class="project-visual design-visual">
+            <div class="design-shapes">
+              <div class="ds ds1"></div>
+              <div class="ds ds2"></div>
+              <div class="ds ds3"></div>
+            </div>
+            <div class="project-badge">Figma</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag design">Design</span>
+          <h3>Kratosyn Website Templates</h3>
+          <p>A collection of high-quality, professionally designed templates for websites and web applications.
+            These templates are designed to help individuals and teams organize their work, streamline their
+            workflows,
+            and
+            achieve their goals more effectively.</p>
+          <div class="work-tags">
+            <span>Figma</span><span>Web Design</span><span>UI/UX</span>
+          </div>
+          <a href="https://kratosyn.co.uk/" class="work-link">View Project →</a>
+        </div>
+      </article>
+
+      <article class="work-card" data-cat="design" id="project-design2">
+        <div class="work-card-img design-bg">
+          <div class="project-visual design-visual">
+            <div class="design-shapes alt">
+              <div class="ds ds1"></div>
+              <div class="ds ds2"></div>
+              <div class="ds ds3"></div>
+            </div>
+            <div class="project-badge">Figma</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag design">Design</span>
+          <h3>Enchanted Decor</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor,
+            dignissim
+            sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa,
+            varius
+            a,
+            sit amet, semper a, massa. Pellentesque placerat dolor sit amet enim.</p>
+          <div class="work-tags">
+            <span>Figma</span><span>Design System</span><span>Prototyping</span>
+          </div>
+          <a href="https://enchantingdecor.co.uk/" class="work-link">View Project →</a>
+        </div>
+      </article>
+
+      <!-- MUSIC PROJECTS -->
+      <article class="work-card" data-cat="music" id="project-music1">
+        <div class="work-card-img music-bg">
+          <div class="project-visual music-visual">
+            <div class="waveform">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="project-badge">Original</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag music">Music</span>
+          <h3>Juliet</h3>
+          <p>Juliet is an original song produced, mixed, and mastered by me. It is a pop song about love and
+            heartbreak.
+          </p>
+          <div class="work-tags">
+            <span>Production</span><span>Mixing</span><span>Mastering</span>
+          </div>
+          <a href="https://open.spotify.com/track/3W6TqJ1rQ3t1eP6u7r1wQW?si=b2c2b2c2b2c2b2c2" class="work-link">Listen
+            →</a>
+        </div>
+      </article>
+
+      <article class="work-card" data-cat="music" id="project-music2">
+        <div class="work-card-img music-bg">
+          <div class="project-visual music-visual">
+            <div class="waveform alt">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="project-badge">Soundtrack</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag music">Music</span>
+          <h3>Mixing</h3>
+          <p>I mix music to cut and add it seamlessly to other songs to merge them together.</p>
+          <div class="work-tags">
+            <span>Editing</span><span>Mixing</span><span>DAW</span>
+          </div>
+          <a href="#" class="work-link">Listen →</a>
+        </div>
+      </article>
+
+      <!-- VIDEO PROJECTS -->
+      <article class="work-card" data-cat="video" id="project-video1">
+        <div class="work-card-img video-bg">
+          <div class="project-visual video-visual">
+            <div class="film-strip">
+              <div class="frame f1"></div>
+              <div class="frame f2"></div>
+              <div class="frame f3"></div>
+            </div>
+            <div class="play-btn">▶</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag video">Video</span>
+          <h3>Trip Reel</h3>
+          <p>A video reel of my trip to pune in 2026.</p>
+          <div class="work-tags">
+            <span>Premiere Pro</span><span>After Effects</span><span>Color Grade</span>
+          </div>
+          <a href="#" class="work-link">Watch →</a>
+        </div>
+      </article>
+
+      <article class="work-card" data-cat="video" id="project-video2">
+        <div class="work-card-img video-bg">
+          <div class="project-visual video-visual">
+            <div class="film-strip alt">
+              <div class="frame f1"></div>
+              <div class="frame f2"></div>
+              <div class="frame f3"></div>
+            </div>
+            <div class="play-btn">▶</div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag video">Video</span>
+          <h3>Muffin Song - Music Cover Video</h3>
+          <p>A proffesinally shot and edited music video.</p>
+          <div class="work-tags">
+            <span>Editing</span><span>Mixing</span><span>DAW</span>
+          </div>
+          <a href="#" class="work-link">Watch →</a>
+        </div>
+      </article>
+
+      <!-- OTHER -->
+      <article class="work-card" data-cat="other" id="project-other1">
+        <div class="work-card-img other-bg">
+          <div class="project-visual other-visual">
+            <div class="other-icons">
+              <span>📸</span><span>✍️</span><span>🎮</span>
+            </div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat-tag other">More</span>
+          <h3>Photography & Visual Storytelling</h3>
+          <p>Street and portrait photography exploring urban identity, light, and shadow. Shot on both digital and
+            film,
+            edited with a signature muted palette.</p>
+          <div class="work-tags">
+            <span>Photography</span><span>Lightroom</span><span>Storytelling</span>
+          </div>
+          <a href="#" class="work-link">View Gallery →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ───────── ABOUT ───────── -->
+  <section class="section about-section" id="about">
+    <div class="about-container">
+      <div class="about-card glass-card">
+        <div class="about-top">
+          <div class="about-avatar">
+            <div class="avatar-inner">
+              <span class="avatar-suit">♠</span>
+            </div>
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="about-intro">
+            <p class="section-eyebrow">About Me</p>
+            <h2 class="section-title">The <em>Jack</em></h2>
+            <p class="about-tagline">"Master of none, but better than a master of one."</p>
+          </div>
+        </div>
+        <div class="about-body">
+          <p>
+            I'm a multi-disciplinary creative who refuses to be boxed in. Whether I'm architecting a full-stack
+            application, crafting a Figma design system, producing a beat from scratch, or cutting a cinematic
+            video, I try my best to bring the same obsessive attention to craft to everything I touch.
+          </p>
+          <p>
+            My background spans software engineering, visual design, audio production, and content creation.
+            I believe the best creative work happens at the intersections - where code meets design, where music
+            meets motion, where logic meets intuition.
+          </p>
+          <p>
+            I'm driven by curiosity. I pick up new skills the way other people collect hobbies - fast, deep and with
+            genuine passion. If there's something worth making, I'll figure out how to make it.
+          </p>
+        </div>
+        <div class="about-skills">
+          <div class="skill-column">
+            <h4>Development</h4>
+            <div class="skill-items">
+              <span>React / Next.js</span>
+              <span>Python / FastAPI</span>
+              <span>Node.js</span>
+              <span>SQL & NoSQL</span>
+            </div>
+          </div>
+          <div class="skill-column">
+            <h4>Design</h4>
+            <div class="skill-items">
+              <span>Figma</span>
+              <span>UI/UX Systems</span>
+              <span>Branding</span>
+              <span>Motion Design</span>
+            </div>
+          </div>
+          <div class="skill-column">
+            <h4>Creative</h4>
+            <div class="skill-items">
+              <span>Music Production</span>
+              <span>Video Editing</span>
+              <span>Photography</span>
+              <span>Storytelling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── ACHIEVEMENTS ───────── -->
+  <section class="section achievements-section" id="achievements">
+    <div class="section-header">
+      <p class="section-eyebrow">Milestones</p>
+      <h2 class="section-title">The <em>Wins</em></h2>
+    </div>
+
+    <div class="achievements-grid">
+
+      <div class="achievement-card glass-card" id="ach-1">
+
+        <div class="ach-content">
+          <div class="ach-year">2025</div>
+          <h3>Achievement no 1</h3>
+          <p>Description of Achievement no 1</p>
+        </div>
+        <div class="ach-glow"></div>
+      </div>
+
+      <div class="achievement-card glass-card" id="ach-2">
+        <div class="ach-content">
+          <div class="ach-year">2026</div>
+          <h3>Achievement no 2</h3>
+          <p>Description of Achievement no 2</p>
+        </div>
+        <div class="ach-glow"></div>
+      </div>
+  </section>
+
+  <!-- ───────── REVIEWS ───────── -->
+  <section class="section reviews-section" id="reviews">
+    <div class="section-header">
+      <p class="section-eyebrow">Client Reviews</p>
+      <h2 class="section-title">What They <em>Say</em></h2>
+    </div>
+
+    <div class="reviews-track-wrapper">
+      <div class="reviews-track" id="reviewsTrack">
+
+        <div class="review-card glass-card" id="review-1">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Working with Jack was unlike any freelance experience I've had. He delivered a
+            full
+            brand identity AND set up the website — I didn't have to hire two different people. Absolute legend."
+          </p>
+          <div class="reviewer">
+            <div class="reviewer-avatar rv1">A</div>
+            <div>
+              <strong>Alex M.</strong>
+              <span>Founder, TechBrand Co.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card glass-card" id="review-2">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"He edited our product launch video and composed the background music. The result
+            was
+            so polished we thought we'd hired a full studio. Blew our expectations out of the water."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar rv2">S</div>
+            <div>
+              <strong>Sara K.</strong>
+              <span>Marketing Lead, StartupXYZ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card glass-card" id="review-3">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The Figma design system he built us is still the backbone of our product two years
+            later. Incredibly systematic thinker — rare to find in a designer."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar rv3">R</div>
+            <div>
+              <strong>Rohan T.</strong>
+              <span>CPO, SaaSPlatform Inc.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card glass-card" id="review-4">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I gave him a brief and he came back with something 10x better than what I
+            imagined.
+            His range is genuinely insane — dev, design, music, everything. Highly recommend."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar rv4">J</div>
+            <div>
+              <strong>James L.</strong>
+              <span>Creative Director, Agency Z</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card glass-card" id="review-5">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Fast, communicative, and ridiculously talented. He coded our dashboard from
+            scratch
+            and it looked better than our Figma mockups. Will absolutely work with him again."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar rv5">M</div>
+            <div>
+              <strong>Maya P.</strong>
+              <span>CEO, DataViz Labs</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="reviews-controls">
+        <button class="rev-btn" id="revPrev" aria-label="Previous review">‹</button>
+        <div class="rev-dots" id="revDots">
+          <span class="rev-dot active" data-i="0"></span>
+          <span class="rev-dot" data-i="1"></span>
+          <span class="rev-dot" data-i="2"></span>
+          <span class="rev-dot" data-i="3"></span>
+          <span class="rev-dot" data-i="4"></span>
+        </div>
+        <button class="rev-btn" id="revNext" aria-label="Next review">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── CONTACT ───────── -->
+  <section class="section contact-section" id="contact">
+    <div class="contact-container">
+      <div class="contact-left">
+        <p class="section-eyebrow">Let's Work</p>
+        <h2 class="section-title">Deal Me <em>In</em></h2>
+        <p>Got a project? or An idea that needs a little of everything? Let's make something worth remembering.</p>
+        <div class="contact-links">
+          <a href="mailto:nathanave31@gmail.com" class="contact-link" id="email-link">
+            <span class="cl-icon">✉️</span>
+            <span>nathanave31@gmail.com</span>
+          </a>
+          <a href="https://x.com/itsnathanielave" class="contact-link" id="twitter-link">
+            <span class="cl-icon"> 𝕏 </span>
+            <span>@itsnathanielave</span>
+          </a>
+          <a href="https://github.com/nakadakos" class="contact-link" id="github-link">
+            <span class="cl-icon">⌨️</span>
+            <span>github.com/nakadakos</span>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form glass-card" id="contactForm">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Nathaniel Pereira" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="natha@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me about your project…" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" id="submitBtn">Send Message ♠</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ───────── FOOTER ───────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span>Nathan -</span>
+        <span class="nav-suit">♠</span>
+        <span>ve Pereira</span>
+      </div>
+      <p class="footer-copy">© 2026 · Built by a Jack of All</p>
+      <p class="footer-sub">Code · Design · Music · Video · Everything</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    <ul>
+      <li><a href="#work" class="mobile-nav-link">Work</a></li>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#achievements" class="mobile-nav-link">Achievements</a></li>
+      <li><a href="#reviews" class="mobile-nav-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Let's Talk</a></li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
